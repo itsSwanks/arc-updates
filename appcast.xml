@@ -3,6 +3,37 @@
     <channel>
         <title>Arc</title>
         <item>
+            <title>1.0.15</title>
+            <pubDate>Sat, 12 Dec 2026 13:01:48 +0400</pubDate>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>1.0.15</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<style>
+  .arc-notes { font: 13px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif; -webkit-font-smoothing: antialiased; padding: 2px 2px 6px; }
+  .arc-notes .eyebrow { font-size: 11px; letter-spacing: .07em; text-transform: uppercase; color: #17B890; font-weight: 700; margin: 0 0 3px; }
+  .arc-notes h2 { font-size: 17px; font-weight: 700; margin: 0 0 11px; }
+  .arc-notes p { margin: 0 0 8px; opacity: .82; }
+  .arc-notes ul { margin: 6px 0 0; padding: 0; list-style: none; }
+  .arc-notes li { margin: 8px 0; padding-left: 20px; position: relative; opacity: .9; }
+  .arc-notes li::before { content: ""; position: absolute; left: 3px; top: 8px; width: 6px; height: 6px; border-radius: 50%; background: #17B890; }
+</style>
+<div class="arc-notes">
+  <p class="eyebrow">What's new</p>
+  <h2>Arc 1.0.15</h2>
+  <ul><li>Arc now connects by itself after you restart your Mac</li><li>Discord and similar apps are fully covered again</li><li>Arc notices when part of a protected app goes around it, fixes the routing and restarts the app. You can turn automatic restarts off in Settings</li><li>The VPN is back right away after your Mac sleeps</li><li>Opening Arc from the menu bar no longer drops the VPN</li><li>Arc tells you when the VPN server is not answering</li></ul>
+</div>
+]]></description>
+            <enclosure url="https://github.com/itsSwanks/arc-updates/releases/download/updates/Arc-1.0.15.dmg" length="8093630" type="application/octet-stream" sparkle:edSignature="ioIZp5cn8dXotT38phzTGPD9rZKx+0MN9mJDqrlHmuA1BKxWiFE8S+u5iejYdRjjkEB5ZoWW2/RMQlI2vUTxAg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/itsSwanks/arc-updates/releases/download/updates/Arc26-18.delta" sparkle:deltaFrom="18" length="2879062" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TTDUy2yk+xvMWNG6INypfcVotj6iWt0o8vAaopT5CoUmPUjojr/u2AB0ywN8BENQPQoKQ1MOJrmPWG2206I0CA=="/>
+                <enclosure url="https://github.com/itsSwanks/arc-updates/releases/download/updates/Arc26-17.delta" sparkle:deltaFrom="17" length="2880582" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Te8jRAW4zjLJy6gtj+egcSRCpAKicxCK/RbQctHoUx/YDUYRMU181MQHlY6Xw4X1xmEQq9cdTkugnrVUNN1mCA=="/>
+                <enclosure url="https://github.com/itsSwanks/arc-updates/releases/download/updates/Arc26-16.delta" sparkle:deltaFrom="16" length="2883446" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="plZmaG8TxgiBlEgNKag8bn0lAEu7/0IQTmXuA+g4aS3f7Fidj1UpSRHP2RKUJpwwOXLvZdc6hn1cTsRhP7SdBg=="/>
+                <enclosure url="https://github.com/itsSwanks/arc-updates/releases/download/updates/Arc26-15.delta" sparkle:deltaFrom="15" length="2890638" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7y9OamRyY5bshYIxv6BWcXCRAJkcCdKQZBTFwQErbs9LPa+2Y/YlAOcbsiQ3mtkPkcK9k3uCTjF/Tl3fYV9TAA=="/>
+                <enclosure url="https://github.com/itsSwanks/arc-updates/releases/download/updates/Arc26-14.delta" sparkle:deltaFrom="14" length="2890262" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="I05t3/m78xPfC4LDgiU4cOxY9XfB+NXmyfz6WKPnn92mPUWevQYoGLHG+NigKc3Nj9dvSos+PEGMyFnRIbkkDQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.7</title>
             <pubDate>Tue, 25 Aug 2026 22:16:08 +0400</pubDate>
             <sparkle:version>18</sparkle:version>
@@ -62,37 +93,6 @@
                 <enclosure url="https://github.com/itsSwanks/arc-updates/releases/download/updates/Arc17-14.delta" sparkle:deltaFrom="14" length="145178" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="78FOuN88kYC35HaazH9mPbyptC9EiDh+haNVl0buIIxifAqbK/tI+s4vdDNHZzSx9wxr5naDKw4N/9foSSg4AQ=="/>
                 <enclosure url="https://github.com/itsSwanks/arc-updates/releases/download/updates/Arc17-13.delta" sparkle:deltaFrom="13" length="145046" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="l6sfVEr969rBh5fS8ed9pMiQzUnyrasFxwerlTCa59RnmyCM+8GJA1i4wt0EGjZhqL0yYxVZRPzSIAKuA2aABw=="/>
                 <enclosure url="https://github.com/itsSwanks/arc-updates/releases/download/updates/Arc17-12.delta" sparkle:deltaFrom="12" length="170274" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jbVkTZvl0JP2+vqzotQ+LK3l5SnBlOcdwSkFcJxJmfatqCa879n01rKoSJMdk1bOKnqBD0mDx6aGS/Y8/sXYDA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.5</title>
-            <pubDate>Tue, 18 Aug 2026 17:56:41 +0400</pubDate>
-            <sparkle:version>16</sparkle:version>
-            <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<style>
-  .arc-notes { font: 13px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif; -webkit-font-smoothing: antialiased; padding: 2px 2px 6px; }
-  .arc-notes .eyebrow { font-size: 11px; letter-spacing: .07em; text-transform: uppercase; color: #17B890; font-weight: 700; margin: 0 0 3px; }
-  .arc-notes h2 { font-size: 17px; font-weight: 700; margin: 0 0 11px; }
-  .arc-notes p { margin: 0 0 8px; opacity: .82; }
-  .arc-notes ul { margin: 6px 0 0; padding: 0; list-style: none; }
-  .arc-notes li { margin: 8px 0; padding-left: 20px; position: relative; opacity: .9; }
-  .arc-notes li::before { content: ""; position: absolute; left: 3px; top: 8px; width: 6px; height: 6px; border-radius: 50%; background: #17B890; }
-</style>
-<div class="arc-notes">
-  <p class="eyebrow">What's new</p>
-  <h2>Arc 1.0.5</h2>
-  <ul><li>Choose your look: a new System, Dark, or Light appearance control in Settings.</li><li>A clearer gear icon for Settings.</li></ul>
-</div>
-]]></description>
-            <enclosure url="https://github.com/itsSwanks/arc-updates/releases/download/updates/Arc-1.0.5.dmg" length="7865515" type="application/octet-stream" sparkle:edSignature="Po0LcyvbY4GgndNNUjVK/JAKXrbvRf6AwmgJBbwpeHaRojA9u1S3JnXcP8o9IUU5FvRHrUpP58dqwjy51WVeCQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/itsSwanks/arc-updates/releases/download/updates/Arc16-15.delta" sparkle:deltaFrom="15" length="121786" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wpXGIbEcg+nuH61cW0yRiARkk5L02RrSL5CGPplJmrDa1LUQ7mETwwrmm6DB1/65HgEI0poG26GivPXvZrwzCw=="/>
-                <enclosure url="https://github.com/itsSwanks/arc-updates/releases/download/updates/Arc16-14.delta" sparkle:deltaFrom="14" length="125986" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="aOaSzz32902pv8FqpApnjizzaARqOAKqBU06ok6IWW0ICYcU/Kvr4/2FjKvyXxRJXj9js2i//FFtpWRfcVgEBw=="/>
-                <enclosure url="https://github.com/itsSwanks/arc-updates/releases/download/updates/Arc16-13.delta" sparkle:deltaFrom="13" length="126062" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OFUS4r7pISj+t4rOAtdV4ycLnpkh37yBBnQlDD01vQ5rZLXfpm/yo+75A/c8jaxKfcwzddFEeb6uXd+wpW6bAg=="/>
-                <enclosure url="https://github.com/itsSwanks/arc-updates/releases/download/updates/Arc16-12.delta" sparkle:deltaFrom="12" length="158338" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="uZ7PwTVNgDydSKh24D/r7cV3o825mcNUSmgJuaVvGO/dUu4ZmlX0cHbiksF1lvaJrLGRWR1/e1VqUhbeQUI0DQ=="/>
-                <enclosure url="https://github.com/itsSwanks/arc-updates/releases/download/updates/Arc16-11.delta" sparkle:deltaFrom="11" length="160446" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7qtu5y366DJsXys3mRb79/iwbaP6PX6N+RvVb9UaoYr3UPJ+7KvGFpsqW7xZr6hh9eJJZffY7kxAyQ+mUd4zBg=="/>
             </sparkle:deltas>
         </item>
     </channel>
